@@ -1,5 +1,7 @@
 # Bruno Henrique — Desenvolvedor Full Stack e Power Platform
 
+### ▶ [Portfólio ao vivo](https://portfolio-bruno-pied.vercel.app) · [Demo do sistema de orçamentos](https://demo-sistema-orcamentos.vercel.app)
+
 Desenvolvedor com **3 anos e 4 meses de experiência** como **Desenvolvedor Pleno I na FAC Sistemas e Consultoria** (fev/2022–jun/2025), em sistemas web corporativos usados por **mais de 10 clientes**, com **PHP 7/8, JavaScript, jQuery, Ajax, MySQL, SQL e SQL Server** — incluindo manutenção evolutiva e corretiva, relatórios gerenciais, integração via **REST API**, implantação/go-live, suporte e troubleshooting.
 
 Também trabalho com **Microsoft Power Platform e Dynamics 365** — especialização pela **AlfaPeople**, com Power Apps, Power Automate, Dataverse, aplicativos Model-driven, Business Rules, JavaScript, Ribbon Workbench, solução gerenciada/ALM e plugin em **C#/.NET** (SDK Dynamics 365, `IPlugin`). Sigo me aprofundando em C#/.NET.
@@ -26,8 +28,8 @@ Ajudo pequenas empresas e equipes a sair da planilha e do processo manual: siste
 
 ## Projetos
 
-- **[Sistema de orçamentos em PHP](https://github.com/11Bruno11/sistema-orcamentos-php)** — sistema demonstrativo em PHP, MySQL, JavaScript e jQuery: login, dashboard, clientes e orçamentos com status e busca. Dados fictícios, feito para mostrar como trabalho.
-- **[Portfólio](https://github.com/11Bruno11/portfolio-bruno)** — página de apresentação dos meus serviços e projetos, em HTML, CSS e JavaScript.
+- **[Sistema de orçamentos em PHP (OrçaPro)](https://github.com/11Bruno11/sistema-orcamentos-php)** — **[demo ao vivo](https://demo-sistema-orcamentos.vercel.app)** · sistema demonstrativo em PHP, MySQL, JavaScript e jQuery: dashboard do mês atual, funil, clientes, aba de relatórios com histórico completo e máscaras de valor/telefone. Dados fictícios, feito para mostrar como trabalho.
+- **[Portfólio](https://portfolio-bruno-pied.vercel.app)** — página de apresentação dos meus serviços e projetos, em HTML, CSS e JavaScript ([código](https://github.com/11Bruno11/portfolio-bruno)).
 - **[AlphaPeopleTCC](https://github.com/11Bruno11/AlphaPeopleTCC)** — CRM de Atendimento, projeto da especialização AlfaPeople + TCC: Dataverse, aplicativo Model-driven, Power Automate, Business Rules, JavaScript, Ribbon Workbench, solução gerenciada e plugin em C# com SDK Dynamics 365.
 - **[Dungeon Crawler CLI](https://github.com/11Bruno11/dungeon-crawler-cli)** — jogo de terminal em C#, parte dos meus estudos e evolução em C#/.NET.
 
@@ -55,4 +57,6 @@ Sem promessa milagrosa: escopo claro, entrega combinada e comunicação direta.
 
 - GitHub: [@11Bruno11](https://github.com/11Bruno11)
 - LinkedIn: [linkedin.com/in/bruno-henrique-costa](https://www.linkedin.com/in/bruno-henrique-costa)
-- Portfólio: [github.com/11Bruno11/portfolio-bruno](https://github.com/11Bruno11/portfolio-bruno)
+- Portfólio: [portfolio-bruno-pied.vercel.app](https://portfolio-bruno-pied.vercel.app)
+- E-mail: [brunohen0202@gmail.com](mailto:brunohen0202@gmail.com)
+- WhatsApp: [(31) 97151-1486](https://wa.me/5531971511486?text=Ol%C3%A1%20Bruno%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20sistema/automa%C3%A7%C3%A3o.)
